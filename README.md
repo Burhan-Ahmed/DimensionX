@@ -1,2 +1,2 @@
 # DimensionX
-A Technical Assessment
+Another Practice Project based on fundamental computer vision
